@@ -1,4 +1,4 @@
-# 2027, one sentence: an AI agent mines a Bitcoin block alone and spends it.
+# 2027, one sentence (119 chars): an AI agent mines a Bitcoin block alone and spends it.
 # The contest wants a single bold, checkable forecast, at most 180
 # characters, naming Bitcoin, an AI agent and 2027, sharp enough to
 # stand out from the usual "both will go up" entries. Five tests
@@ -75,7 +75,7 @@ def _choose(drafts):
         if len(marks) != len(AXES):
             raise ValueError("every draft needs one grade per axis: %r" % (wording,))
         if min(marks) < 0 or max(marks) > 10:
-            raise ValueError("grades run from 0 to 10: %r" % (wording,))
+            raise ValueError("grades run 0 to 10 on each axis: %r" % (wording,))
         key = (sum(marks), marks, -len(wording))
         if top_key is None or key > top_key:
             top_key = key
